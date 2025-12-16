@@ -35,7 +35,7 @@ function DetailProduct() {
             setActiveSize(res.metadata.variants[0].sizes?.[0]?.size || '');
         }
 
-        document.title = `5S Fashion - ${res.metadata.nameProduct}`;
+        document.title = `MuseStudio - ${res.metadata.nameProduct}`;
     };
 
     useEffect(() => {

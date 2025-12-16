@@ -6,6 +6,7 @@ import { requestLogout } from '../config/UserRequest';
 import { toast } from 'react-toastify';
 import useDebounce from '../hooks/useDebounce';
 import { requestSearchProduct } from '../config/ProductRequest';
+import logo from '../assets/img/logo.png';
 
 const menuItems = [
     { name: 'Sản phẩm', path: '/products' },
@@ -54,7 +55,7 @@ function Header() {
                 {/* Logo */}
                 <Link to={'/'}>
                     <div className="flex items-center gap-3 group cursor-pointer">
-                        <img src="https://5sfashion.vn/frontend/assets/images/logo.png" alt="" />
+                        <img src={logo} alt="MuseStudio Logo" />
                     </div>
                 </Link>
 

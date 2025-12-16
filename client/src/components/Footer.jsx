@@ -6,7 +6,7 @@ function Footer() {
             <div className="w-[80%] mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 text-sm text-gray-700">
                 {/* Cột 1: Công ty */}
                 <div>
-                    <h3 className="font-bold mb-3 uppercase">Công ty cổ phần 5S Fashion</h3>
+                    <h3 className="font-bold mb-3 uppercase">Công ty cổ phần MuseStudio</h3>
                     <div className="flex items-center gap-2 mb-2">
                         <Phone size={18} className="text-gray-600" />
                         <span>
@@ -47,9 +47,9 @@ function Footer() {
                     </ul>
                 </div>
 
-                {/* Cột 5: Về 5S Fashion */}
+                {/* Cột 5: Về MuseStudio */}
                 <div>
-                    <h3 className="font-bold mb-3 uppercase">Về 5S Fashion</h3>
+                    <h3 className="font-bold mb-3 uppercase">Về MuseStudio</h3>
                     <ul className="space-y-2">
                         <li>Tin tức</li>
                         <li>Hệ thống cửa hàng</li>

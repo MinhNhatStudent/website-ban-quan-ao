@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-import img1 from '../assets/img/about1.png';
+import bn1 from '../assets/img/bn1.png';
+import bn2 from '../assets/img/bn2.png';
+import bn3 from '../assets/img/bn3.png';
 // Xử lý hình banner ở đây
 
 function Banner() {
@@ -11,19 +13,19 @@ function Banner() {
     const slides = [
         {
             id: 1,
-            src: img1,
+            src: bn1,
             title: 'Fashion Collection 2024',
             subtitle: 'Discover the latest trends',
         },
         {
             id: 2,
-            src: 'https://1557691689.e.cdneverest.net/fast/0x0/filters:format(webp)/static.5sfashion.vn/storage/home/slider/FMKHP41aovhMad3jNL9DoAwWUtCsWQVa.jpg',
+            src: bn2,
             title: 'Premium Quality',
             subtitle: 'Crafted with excellence',
         },
         {
             id: 3,
-            src: 'https://1557691689.e.cdneverest.net/fast/0x0/filters:format(webp)/static.5sfashion.vn/storage/home/slider/wG5saJI7xw4ANH2ZL3ycfQQUnflvYjAj.jpg',
+            src: bn3,
             title: 'Exclusive Offers',
             subtitle: 'Limited time deals',
         },

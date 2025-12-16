@@ -37,7 +37,7 @@ const SendMailForgotPassword = async (email, otp) => {
 
         // Cấu hình email
         const mailOptions = {
-            from: `"5s Fashion" <${EMAIL_USER}>`,
+            from: `"MuseStudio" <${EMAIL_USER}>`,
             to: email,
             subject: 'Yêu cầu đặt lại mật khẩu',
             text: `Mã OTP để đặt lại mật khẩu của bạn là: ${otp}`,
@@ -119,7 +119,7 @@ const SendMailForgotPassword = async (email, otp) => {
                     </div>
                     <div class="footer">
                         Trân trọng,<br/>
-                        <strong>5s Fashion</strong>
+                        <strong>MuseStudio</strong>
                     </div>
                 </div>
             </body>

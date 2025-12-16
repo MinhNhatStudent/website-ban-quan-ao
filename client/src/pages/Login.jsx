@@ -10,7 +10,7 @@ import { GoogleOAuthProvider, GoogleLogin } from '@react-oauth/google';
 
 function Login() {
     useEffect(() => {
-        document.title = 'Đăng nhập - 5S Fashion';
+        document.title = 'Đăng nhập - MuseStudio';
     }, []);
 
     const [loading, setLoading] = useState(false);

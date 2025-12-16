@@ -37,7 +37,7 @@ const SendMailVerifyAccount = async (email, otp) => {
 
         // Cấu hình email
         const mailOptions = {
-            from: `"5S Fashion" <${EMAIL_USER}>`,
+            from: `"MuseStudio" <${EMAIL_USER}>`,
             to: email,
             subject: 'Xác minh tài khoản của bạn',
             text: `Mã OTP để xác minh tài khoản của bạn là: ${otp}`,
@@ -120,7 +120,7 @@ const SendMailVerifyAccount = async (email, otp) => {
                     </div>
                     <div class="footer">
                         Trân trọng,<br/>
-                        <strong>5s Fashion</strong>
+                        <strong>MuseStudio</strong>
                     </div>
                 </div>
             </body>

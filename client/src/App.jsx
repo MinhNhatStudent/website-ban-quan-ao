@@ -11,7 +11,7 @@ import SuggestProduct from './components/SuggestProduct';
 
 function App() {
     useEffect(() => {
-        document.title = '5S Fashion - Thời trang đẳng cấp';
+        document.title = 'MuseStudio - Thời trang đẳng cấp';
     }, []);
 
     return (

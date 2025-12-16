@@ -1,6 +1,7 @@
 import { requestGetAllProducts } from '../config/ProductRequest';
 import ProductCard from './CardBody';
 import { useEffect, useState } from 'react';
+import bn from '../assets/img/bn-ngang.png';
 
 function ProductTab() {
     const [activeTab, setActiveTab] = useState('banchay');
@@ -70,11 +71,7 @@ function ProductTab() {
             </div>
 
             <div className="mt-5">
-                <img
-                    src="https://1557691689.e.cdneverest.net/fast/2826x0/filters:format(webp)/static.5sfashion.vn/storage/home/collect/horPjsrBS9C6BMqDITdrRRSaMfIpXH3s.jpg"
-                    alt="test"
-                    className="w-full h-auto rounded-lg"
-                />
+                <img src={bn} alt="test" className="w-full h-auto rounded-lg" />
             </div>
         </div>
     );
